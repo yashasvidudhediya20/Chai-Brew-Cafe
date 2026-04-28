@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai & Brew Cafe - Taste of India in Every Sip</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Mukta:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <div class="loader-text">☕ Brewing your experience...</div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Chai <span>&</span> Brew</a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="menu.html" class="nav-link">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="order.html" class="nav-link">Order</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                </li>
+                <li>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Chai <span>&</span> Brew</h1>
+            <p class="hero-tagline">Taste of <span class="highlight">India</span> in Every Sip ☕</p>
+            <a href="menu.html" class="btn">Order Now</a>
+            <a href="about.html" class="btn btn-secondary">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Featured Items Section -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our <span>Popular</span> Items</h2>
+                <p class="section-subtitle">Customer favorites from our menu</p>
+            </div>
+            <div class="items-grid">
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="images/masalachai.jpg" alt="Masala Chai">
+                        <span class="item-badge">Bestseller</span>
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Masala Chai</h3>
+                        <p class="item-desc">Traditional spiced Indian tea</p>
+                        <div class="item-footer">
+                            <span class="item-price"><span class="rupee">₹</span>30</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="images/coldcoffee.jpg" alt="Cold Coffee">
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Cold Coffee</h3>
+                        <p class="item-desc">Creamy chilled coffee</p>
+                        <div class="item-footer">
+                            <span class="item-price"><span class="rupee">₹</span>80</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="images/vadapav.jpg" alt="Vada Pav">
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Vada Pav</h3>
+                        <p class="item-desc">Mumbai's favorite snack</p>
+                        <div class="item-footer">
+                            <span class="item-price"><span class="rupee">₹</span>30</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="item-card">
+                    <div class="item-image">
+                        <img src="images/paneersandwich.jpg" alt="Paneer Sandwich">
+                    </div>
+                    <div class="item-info">
+                        <h3 class="item-name">Paneer Sandwich</h3>
+                        <p class="item-desc">Grilled with spiced paneer</p>
+                        <div class="item-footer">
+                            <span class="item-price"><span class="rupee">₹</span>70</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Customer <span>Reviews</span></h2>
+                <p class="section-subtitle">What our customers say</p>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-avatar">👨</div>
+                    <p class="review-text">"Best masala chai in town! Reminds me of roadside chai from Mumbai."</p>
+                    <p class="review-author">- Rahul Sharma</p>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-avatar">👩</div>
+                    <p class="review-text">"Amazing vada pav! Authentic Mumbai taste. Quick delivery too."</p>
+                    <p class="review-author">- Priya Patel</p>
+                    <div class="review-rating">★★★★★</div>
+                </div>
+                <div class="review-card">
+                    <div class="review-avatar">👨</div>
+                    <p class="review-text">"Love the cold coffee and sandwiches. Perfect hangout spot!"</p>
+                    <p class="review-author">- Amit Kumar</p>
+                    <div class="review-rating">★★★★☆</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Chai & Brew Cafe</h3>
+                    <p>Serving authentic Indian chai and snacks since 2020. Experience the taste of traditional India in every sip.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="menu.html"><i class="fas fa-chevron-right"></i> Menu</a></li>
+                        <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="order.html"><i class="fas fa-chevron-right"></i> Order</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 9876543210</li>
+                        <li><i class="fas fa-envelope"></i> info@chaibrewcafe.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> 45, MG Road, Bengaluru</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Chai & Brew Cafe. All rights reserved. | Made with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
